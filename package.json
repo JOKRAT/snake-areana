@@ -1,0 +1,15 @@
+{
+  "name": "snakearena",
+  "version": "0.1.0",
+  "private": true,
+  "description": "SnakeArena — 经典贪吃蛇竞技游戏",
+  "scripts": {
+    "dev": "npm run dev --workspace=client",
+    "build": "npm run build --workspace=client"
+  },
+  "workspaces": [
+    "client",
+    "server",
+    "shared"
+  ]
+}
