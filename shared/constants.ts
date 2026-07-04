@@ -14,7 +14,7 @@ export const DEFAULT_CONFIG: GameConfig = {
   playerCount: 1,
   aiCount: 5,
   initialSnakeLength: 5,
-  spawnProtectionTime: 3,       // 秒
+  spawnProtectionTime: 3, // 秒
   boostSpeedMultiplier: 1.5,
   foodCount: 200,
 }

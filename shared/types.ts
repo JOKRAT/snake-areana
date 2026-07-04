@@ -51,9 +51,9 @@ export interface Snake {
 
 /** 资源类型 */
 export enum FoodType {
-  Normal = 'normal',   // 普通 +1
-  Medium = 'medium',   // 中 +3
-  Large = 'large',     // 大 +8
+  Normal = 'normal', // 普通 +1
+  Medium = 'medium', // 中 +3
+  Large = 'large', // 大 +8
 }
 
 /** 资源数据 */

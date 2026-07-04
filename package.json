@@ -2,14 +2,25 @@
   "name": "snakearena",
   "version": "0.1.0",
   "private": true,
+  "type": "module",
   "description": "SnakeArena — 经典贪吃蛇竞技游戏",
   "scripts": {
     "dev": "npm run dev --workspace=client",
-    "build": "npm run build --workspace=client"
+    "build": "npm run build --workspace=client",
+    "lint": "eslint \"client/src/**/*.ts\" \"shared/**/*.ts\"",
+    "lint:fix": "eslint \"client/src/**/*.ts\" \"shared/**/*.ts\" --fix",
+    "format": "prettier --write \"client/src/**/*.ts\" \"shared/**/*.ts\"",
+    "format:check": "prettier --check \"client/src/**/*.ts\" \"shared/**/*.ts\""
   },
   "workspaces": [
     "client",
     "server",
     "shared"
-  ]
+  ],
+  "devDependencies": {
+    "@typescript-eslint/eslint-plugin": "^8.62.1",
+    "@typescript-eslint/parser": "^8.62.1",
+    "eslint": "^10.6.0",
+    "prettier": "^3.9.4"
+  }
 }
